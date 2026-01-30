@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --color-human-bg: #FFFBF0; /* Warm Cream */
+  --color-human-text: #3D405B; /* Dark Warm Gray */
+  --color-human-primary: #81B29A; /* Sage Green */
+  --color-human-secondary: #E07A5F; /* Terracotta */
+  --color-human-accent: #F2CC8F; /* Soft Yellow/Sand */
+  --color-human-surface: #FFFFFF;
+  --font-heading: "Nunito", sans-serif;
+  --font-body: "Open Sans", sans-serif;
+}
+
+:root {
+  font-family: var(--font-body);
+  background-color: var(--color-human-bg);
+  color: var(--color-human-text);
+}
+
+body {
+  @apply bg-human-bg text-human-text;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+}
+
+/* Organic Shapes */
+.blob-shape {
+  border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+}
+
+.blob-shape-2 {
+  border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+}
+
+.btn-human {
+  @apply bg-human-primary text-white px-8 py-3 rounded-full font-heading font-bold text-lg transition-transform hover:scale-105 hover:bg-[#6FA088] shadow-lg shadow-human-primary/20;
+}
+
+.btn-human-secondary {
+  @apply bg-human-secondary text-white px-8 py-3 rounded-full font-heading font-bold text-lg transition-transform hover:scale-105 hover:bg-[#D0694E] shadow-lg shadow-human-secondary/20;
+}
+
+.btn-human-outline {
+  @apply bg-transparent border-2 border-human-text text-human-text px-8 py-3 rounded-full font-heading font-bold text-lg transition-colors hover:bg-human-text hover:text-white;
+}
+
+.card-human {
+  @apply bg-human-surface rounded-[2rem] p-8 shadow-xl shadow-[#3D405B]/5 border-2 border-transparent hover:border-human-primary/20 transition-all duration-300;
+}
